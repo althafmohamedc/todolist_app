@@ -6,6 +6,8 @@ class Home extends StatelessWidget {
   TextEditingController taskcontroller = TextEditingController();
   final formkey = GlobalKey<FormState>();
 
+  Home({super.key});
+
   @override
   Widget build(BuildContext context) {
     final tododata = context.watch<Taskcontroller>();
